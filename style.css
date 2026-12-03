@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.ingreso-datos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    gap: 20px;
+}
+
+#name {
+    padding: 15px;
+    font-size: 16px;
+    border: none;
+    background-color: #d0f0ff;
+    border-bottom: 1px solid black;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    outline: none;
+}
+
+#addBtn {
+    background-color: #84db00;
+    padding: 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nombres {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 50px;
+    margin: auto;
+}
+
+.nombre {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    align-items: center;
+    gap: 10vh;
+    border-bottom: 1px solid #0092cc;
+    width: 500px;
+}
+
+.opciones {
+    display: flex;
+    gap: 20px;
+}
+
+.saveBtn {
+    border: none;
+    outline: none;
+    color: #0092cc;
+    background-color: #ffffff00;
+    cursor: pointer;
+}
+
+.saveBtn:hover {
+    color: #00719e;
+}
+
+.deleteBtn {
+    border: none;
+    outline: none;
+    color: #c90700;
+    background-color: #ffffff00;
+    cursor: pointer;
+}
+
+.deleteBtn:hover {
+    color: #8d0500;
+}
+
+.desactivado {
+    color: #ccc;
+}
+
+.saveBtn:disabled {
+    cursor: not-allowed;
+}
+
+.saveBtn:disabled:hover {
+    color: #ccc;
+}
